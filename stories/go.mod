@@ -5,9 +5,9 @@ go 1.27.4
 replace github.com/veltylabs/device_manager => ../
 
 require (
-	github.com/veltylabs/device_manager v0.2.197
+	github.com/veltylabs/device_manager v0.2.198
 	webtyp.com/apptest v0.0.18
-	webtyp.com/components v0.8.99
+	webtyp.com/components v0.8.100
 	webtyp.com/widget v0.6.61
 )
 
@@ -35,8 +35,8 @@ require (
 	webtyp.com/deploy v0.2.120 // indirect
 	webtyp.com/devbrowser v0.6.51 // indirect
 	webtyp.com/device v0.1.4 // indirect
-	webtyp.com/document v0.0.6 // indirect
-	webtyp.com/dom v0.13.42 // indirect
+	webtyp.com/document v0.0.7 // indirect
+	webtyp.com/dom v0.13.45 // indirect
 	webtyp.com/env v0.1.7 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.23 // indirect
@@ -57,7 +57,7 @@ require (
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/mcp v0.3.57 // indirect
 	webtyp.com/minify/v2 v2.25.1 // indirect
-	webtyp.com/model v0.2.36 // indirect
+	webtyp.com/model v0.2.37 // indirect
 	webtyp.com/modfind v0.0.11 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/network v0.1.1 // indirect
@@ -74,6 +74,5 @@ require (
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/tinygo v1.0.2 // indirect
 	webtyp.com/unixid v0.3.7 // indirect
-	webtyp.com/view v0.6.132 // indirect
-	webtyp.com/widgetstyle v0.0.10 // indirect
+	webtyp.com/view v0.6.133 // indirect
 )
