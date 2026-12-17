@@ -73,7 +73,7 @@ func (m *Module) GetDevice(tenantId, id string) (Device, error) {
 	}
 	var d Device
 	qb := m.db.Query(&d).Where(Device_.Id).Eq(id).Where(Device_.TenantId).Eq(tenantId)
-	if _, err := ReadOneDevice(qb, &d); err != nil {
+	if err := qb.ReadOne(); err != nil {
 		if orm.IsNotFound(err) {
 			return Device{}, ErrNotFound
 		}
@@ -93,7 +93,7 @@ func (m *Module) FindByIP(tenantId, ip string) (Device, error) {
 	}
 	var ni NetworkInterface
 	qb := m.db.Query(&ni).Where(NetworkInterface_.Ip).Eq(input.CanonicalIP(ip)).Where(NetworkInterface_.TenantId).Eq(tenantId)
-	if _, err := ReadOneNetworkInterface(qb, &ni); err != nil {
+	if err := qb.ReadOne(); err != nil {
 		if orm.IsNotFound(err) {
 			return Device{}, ErrNotFound
 		}
@@ -131,7 +131,8 @@ func (m *Module) ListDevices(tenantId string, filter DeviceFilter) ([]Device, er
 	}
 	qb = qb.OrderBy(Device_.Id).Asc()
 
-	results, err := ReadAllDevice(qb)
+	var results DeviceList
+	err := qb.ReadList(&results)
 	if err != nil {
 		return nil, err
 	}

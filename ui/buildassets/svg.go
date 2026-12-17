@@ -1,6 +1,4 @@
-//go:build !wasm
-
-package ui
+package buildassets
 
 import (
 	laptop "webtyp.com/icons/laptop/buildassets"
@@ -9,16 +7,11 @@ import (
 	"webtyp.com/svg/sprite"
 )
 
-// Icons entrega al build los dibujos de las tres pantallas, tomados del
+// IconSvg entrega al build los dibujos de las tres pantallas, tomados del
 // conjunto compartido webtyp/icons: Equipos (laptop), Zonas (location) e
 // Interfaces de red (network).
 //
-// Ejemplo: sprite := (&ui.Icons{}).IconSvg()
-type Icons struct{}
-
-// IconSvg devuelve los tres dibujos en un solo sprite.
-//
-// Ejemplo: sprite := (&ui.Icons{}).IconSvg()
-func (m *Icons) IconSvg() *sprite.Sprite {
+// Ejemplo: sprite := buildassets.IconSvg()
+func IconSvg() *sprite.Sprite {
 	return sprite.NewSprite(laptop.Def(), location.Def(), network.Def())
 }

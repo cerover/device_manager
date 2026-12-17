@@ -1,5 +1,3 @@
-//go:build wasm
-
 package seed
 
 import (
@@ -35,7 +33,7 @@ func Demo() (view.Demo, error) {
 	return view.Demo{
 		Label:      ui.Label,
 		Timezone:   "America/Santiago",
-		ActingAs:   "u1",
+		Cases:      []view.DemoCase{{ActingAs: "u1"}},
 		Modules:    []crud.Module{mod},
 		Migrations: []ddl.Step{{Name: devicemanager.ModelName, Run: migrate.Migrate}},
 		Screens: func(d view.BrowserDeps) []view.Screen {

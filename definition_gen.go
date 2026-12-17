@@ -4,7 +4,6 @@ package devicemanager
 
 import (
 	"webtyp.com/model"
-	"webtyp.com/orm"
 	"webtyp.com/crud"
 	"webtyp.com/time"
 )
@@ -95,23 +94,6 @@ var Device_ = struct {
 	UpdatedAt: "updated_at",
 }
 
-func ReadOneDevice(qb *orm.QB, model *Device) (*Device, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllDevice(qb *orm.QB) (DeviceList, error) {
-	var results DeviceList
-	err := qb.ReadAll(
-		func() model.Model { return &Device{} },
-		func(m model.Model) { results = append(results, m.(*Device)) },
-	)
-	return results, err
-}
-
 type Zone struct {
 	Id string
 	TenantId string
@@ -181,23 +163,6 @@ var Zone_ = struct {
 	RangeStart: "range_start",
 	RangeEnd: "range_end",
 	UpdatedAt: "updated_at",
-}
-
-func ReadOneZone(qb *orm.QB, model *Zone) (*Zone, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllZone(qb *orm.QB) (ZoneList, error) {
-	var results ZoneList
-	err := qb.ReadAll(
-		func() model.Model { return &Zone{} },
-		func(m model.Model) { results = append(results, m.(*Zone)) },
-	)
-	return results, err
 }
 
 type NetworkInterface struct {
@@ -274,23 +239,6 @@ var NetworkInterface_ = struct {
 	Mac: "mac",
 	Ip: "ip",
 	UpdatedAt: "updated_at",
-}
-
-func ReadOneNetworkInterface(qb *orm.QB, model *NetworkInterface) (*NetworkInterface, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllNetworkInterface(qb *orm.QB) (NetworkInterfaceList, error) {
-	var results NetworkInterfaceList
-	err := qb.ReadAll(
-		func() model.Model { return &NetworkInterface{} },
-		func(m model.Model) { results = append(results, m.(*NetworkInterface)) },
-	)
-	return results, err
 }
 
 func (m *NetworkInterface) SchemaExt() []model.FieldExt {

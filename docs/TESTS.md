@@ -6,7 +6,7 @@
 | [TestTenant_ReadOtherTenantIsNotFound](../tests/conformance_test.go) | Tenant — Read Other Tenant Is Not Found |
 | [TestDevice_CreateRejectsClientTenant](../tests/conformance_test.go) | Device — Create Rejects Client Tenant |
 | [TestDevice_DeleteRemovesItsInterfaces](../tests/conformance_test.go) | Device — Delete Removes Its Interfaces |
-| [TestDemo_Valid](../tests/demo_test.go) | Demo — Valid |
+| [TestDemo_EveryCaseOpens](../tests/demo_test.go) | Cada caso de la demo (`seed.Demo`) abre en el navegador y muestra sus pantallas |
 | [TestNew_RequiresIDs](../tests/device_test.go) | New — Requires IDs |
 | [TestNew_RequiresTenantID](../tests/device_test.go) | New — Requires Tenant ID |
 | [TestCreateDevice_HappyPath](../tests/device_test.go) | Create Device — Happy Path |

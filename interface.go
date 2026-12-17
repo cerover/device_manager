@@ -13,7 +13,7 @@ func (m *Module) GetNetworkInterface(tenantId, id string) (NetworkInterface, err
 	}
 	var ni NetworkInterface
 	qb := m.db.Query(&ni).Where(NetworkInterface_.Id).Eq(id).Where(NetworkInterface_.TenantId).Eq(tenantId)
-	if _, err := ReadOneNetworkInterface(qb, &ni); err != nil {
+	if err := qb.ReadOne(); err != nil {
 		if orm.IsNotFound(err) {
 			return NetworkInterface{}, ErrInterfaceNotFound
 		}
@@ -43,7 +43,8 @@ func (m *Module) ListNetworkInterfaces(tenantId, deviceId, search, after string,
 	}
 	qb = qb.OrderBy(NetworkInterface_.Id).Asc().Limit(limit)
 
-	rows, err := ReadAllNetworkInterface(qb)
+	var rows NetworkInterfaceList
+	err := qb.ReadList(&rows)
 	if err != nil {
 		return nil, err
 	}

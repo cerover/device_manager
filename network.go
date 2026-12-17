@@ -148,9 +148,11 @@ func (n NetworkHosts) ImportHosts(found []network.Discovered) (network.ImportRes
 
 func (n NetworkHosts) macRegistered(mac string) (bool, error) {
 	var ni NetworkInterface
-	rows, err := ReadAllNetworkInterface(n.Devices.db.Query(&ni).
+	var rows NetworkInterfaceList
+	err := n.Devices.db.Query(&ni).
 		Where(NetworkInterface_.Mac).Eq(mac).
-		Where(NetworkInterface_.TenantId).Eq(n.TenantID).Limit(1))
+		Where(NetworkInterface_.TenantId).Eq(n.TenantID).Limit(1).
+		ReadList(&rows)
 	if err != nil {
 		return false, err
 	}

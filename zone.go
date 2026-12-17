@@ -13,7 +13,7 @@ func (m *Module) GetZone(tenantId, id string) (Zone, error) {
 	}
 	var z Zone
 	qb := m.db.Query(&z).Where(Zone_.Id).Eq(id).Where(Zone_.TenantId).Eq(tenantId)
-	if _, err := ReadOneZone(qb, &z); err != nil {
+	if err := qb.ReadOne(); err != nil {
 		if orm.IsNotFound(err) {
 			return Zone{}, ErrZoneNotFound
 		}
@@ -39,7 +39,8 @@ func (m *Module) ListZones(tenantId string, search, after string, limit int) ([]
 	}
 	qb = qb.OrderBy(Zone_.Id).Asc().Limit(limit)
 
-	rows, err := ReadAllZone(qb)
+	var rows ZoneList
+	err := qb.ReadList(&rows)
 	if err != nil {
 		return nil, err
 	}
