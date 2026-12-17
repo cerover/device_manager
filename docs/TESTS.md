@@ -2,6 +2,7 @@
 
 | Test | Regla |
 |---|---|
+| [H-DEVICE-01](../stories/h_device_01_inactive_not_offered.go) | Historia (la corre la app): un equipo creado sin «Activo» no se ofrece donde se elige un equipo hasta activarlo |
 | [TestMount_MatchesDefinition](../tests/conformance_test.go) | Mount — Matches Definition |
 | [TestTenant_ReadOtherTenantIsNotFound](../tests/conformance_test.go) | Tenant — Read Other Tenant Is Not Found |
 | [TestDevice_CreateRejectsClientTenant](../tests/conformance_test.go) | Device — Create Rejects Client Tenant |
