@@ -5,9 +5,9 @@ go 1.27.4
 replace github.com/veltylabs/device_manager => ../
 
 require (
-	github.com/veltylabs/device_manager v0.2.198
+	github.com/veltylabs/device_manager v0.2.199
 	webtyp.com/apptest v0.0.18
-	webtyp.com/components v0.8.100
+	webtyp.com/components v0.8.102
 	webtyp.com/widget v0.6.61
 )
 
@@ -27,16 +27,16 @@ require (
 	webtyp.com/color v0.1.20 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.6 // indirect
-	webtyp.com/crud v0.0.54 // indirect
+	webtyp.com/crud v0.0.55 // indirect
 	webtyp.com/css v0.4.44 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
-	webtyp.com/ddl v0.0.67 // indirect
+	webtyp.com/ddl v0.0.68 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
 	webtyp.com/deploy v0.2.120 // indirect
 	webtyp.com/devbrowser v0.6.51 // indirect
 	webtyp.com/device v0.1.4 // indirect
 	webtyp.com/document v0.0.7 // indirect
-	webtyp.com/dom v0.13.45 // indirect
+	webtyp.com/dom v0.13.46 // indirect
 	webtyp.com/env v0.1.7 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.23 // indirect
@@ -63,16 +63,16 @@ require (
 	webtyp.com/network v0.1.1 // indirect
 	webtyp.com/orm v0.12.77 // indirect
 	webtyp.com/postgres v0.4.57 // indirect
-	webtyp.com/preferences v0.0.32 // indirect
+	webtyp.com/preferences v0.0.33 // indirect
 	webtyp.com/pwa v0.2.64 // indirect
 	webtyp.com/router v0.5.28 // indirect
 	webtyp.com/screenshot v0.0.2 // indirect
 	webtyp.com/securityevent v0.0.12 // indirect
 	webtyp.com/sitec v0.2.142 // indirect
-	webtyp.com/storage v0.2.15 // indirect
+	webtyp.com/storage v0.2.16 // indirect
 	webtyp.com/svg v0.3.46 // indirect
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/tinygo v1.0.2 // indirect
 	webtyp.com/unixid v0.3.7 // indirect
-	webtyp.com/view v0.6.133 // indirect
+	webtyp.com/view v0.6.135 // indirect
 )
