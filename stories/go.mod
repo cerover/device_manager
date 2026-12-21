@@ -5,7 +5,7 @@ go 1.27.4
 replace github.com/veltylabs/device_manager => ../
 
 require (
-	github.com/veltylabs/device_manager v0.2.205
+	github.com/veltylabs/device_manager v0.2.206
 	webtyp.com/apptest v0.0.19
 	webtyp.com/components v0.8.105
 	webtyp.com/widget v0.6.61
