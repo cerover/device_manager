@@ -6,7 +6,7 @@ replace github.com/veltylabs/device_manager => ../
 
 require (
 	github.com/veltylabs/device_manager v0.2.206
-	webtyp.com/apptest v0.0.21
+	webtyp.com/apptest v0.0.22
 	webtyp.com/components v0.8.105
 	webtyp.com/widget v0.6.61
 )
