@@ -6,7 +6,7 @@ replace github.com/veltylabs/device_manager => ../
 
 require (
 	github.com/veltylabs/device_manager v0.2.206
-	webtyp.com/apptest v0.0.22
+	webtyp.com/apptest v0.0.23
 	webtyp.com/components v0.8.105
 	webtyp.com/widget v0.6.61
 )
@@ -65,11 +65,11 @@ require (
 	webtyp.com/orm v0.12.79 // indirect
 	webtyp.com/postgres v0.4.60 // indirect
 	webtyp.com/preferences v0.0.36 // indirect
-	webtyp.com/pwa v0.2.69 // indirect
+	webtyp.com/pwa v0.2.70 // indirect
 	webtyp.com/router v0.5.29 // indirect
 	webtyp.com/screenshot v0.0.2 // indirect
 	webtyp.com/securityevent v0.0.13 // indirect
-	webtyp.com/sitec v0.2.154 // indirect
+	webtyp.com/sitec v0.2.155 // indirect
 	webtyp.com/storage v0.2.16 // indirect
 	webtyp.com/svg v0.3.56 // indirect
 	webtyp.com/time v0.6.9 // indirect
