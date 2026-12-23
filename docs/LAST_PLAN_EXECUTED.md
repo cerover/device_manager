@@ -135,7 +135,7 @@ package tests
 import (
 	"testing"
 
-	"github.com/veltylabs/device_manager/ui"
+	"github.com/cerover/device_manager/ui"
 	"webtyp.com/layout/platformd"
 )
 

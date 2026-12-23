@@ -3,10 +3,10 @@
 package stories
 
 import (
-	devicemanager "github.com/veltylabs/device_manager"
-	"github.com/veltylabs/device_manager/ui"
+	devicemanager "github.com/cerover/device_manager"
+	"github.com/cerover/device_manager/ui"
 	"webtyp.com/apptest"
-	"webtyp.com/components/targetlist"
+	"webtyp.com/components/drive/targetlist"
 	"webtyp.com/widget"
 )
 
@@ -20,7 +20,6 @@ const (
 )
 
 var (
-	clsRow         = targetlist.NameTargetList.Class(targetlist.PartRow)
 	clsRadioOption = widget.NameField.Class(widget.PartRadioOption)
 )
 
@@ -53,14 +52,14 @@ func AddDevice(admin *apptest.Session, name string, active bool) {
 	if active {
 		admin.Check(devicemanager.Device_.IsActive)
 	}
-	admin.Find(clsRow).WithText(name).ExpectVisible()
+	targetlist.Drive(admin).ExpectRow(name)
 	admin.FindButton(crudToggle).Click()
 }
 
 // ActivateDevice marca «Activo» al equipo llamado name en «Equipos», desde la sesión del administrador.
 func ActivateDevice(admin *apptest.Session, name string) {
 	admin.OpenScreen(ui.DevicesID)
-	admin.Find(clsRow).WithText(name).Click()
+	targetlist.Drive(admin).Open(name)
 	admin.FindField(devicemanager.Device_.Name).ExpectValue(name) // la ficha de ese equipo quedó abierta
 	admin.Check(devicemanager.Device_.IsActive)
 }

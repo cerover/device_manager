@@ -5,7 +5,7 @@ package tests
 import (
 	"testing"
 
-	"github.com/veltylabs/device_manager/seed"
+	"github.com/cerover/device_manager/seed"
 	"webtyp.com/layout/app/demotest"
 )
 

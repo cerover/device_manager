@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	"github.com/veltylabs/device_manager"
+	"github.com/cerover/device_manager"
 )
 
 func TestSentinelErrorsStrings(t *testing.T) {

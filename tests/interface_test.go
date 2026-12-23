@@ -5,7 +5,7 @@ import (
 	"testing"
 	"webtyp.com/model"
 
-	devicemanager "github.com/veltylabs/device_manager"
+	devicemanager "github.com/cerover/device_manager"
 	"webtyp.com/network"
 )
 

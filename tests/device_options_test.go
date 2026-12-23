@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	devicemanager "github.com/veltylabs/device_manager"
+	devicemanager "github.com/cerover/device_manager"
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"
 )

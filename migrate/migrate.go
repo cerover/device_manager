@@ -3,7 +3,7 @@ package migrate
 import (
 	"webtyp.com/ddl"
 
-	devicemanager "github.com/veltylabs/device_manager"
+	devicemanager "github.com/cerover/device_manager"
 )
 
 // Migrate reconcilia el esquema de base de datos de device_manager: Zone, Device,

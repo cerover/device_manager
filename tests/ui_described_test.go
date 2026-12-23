@@ -3,8 +3,8 @@ package tests
 import (
 	"testing"
 
-	devicemanager "github.com/veltylabs/device_manager"
-	"github.com/veltylabs/device_manager/ui"
+	devicemanager "github.com/cerover/device_manager"
+	"github.com/cerover/device_manager/ui"
 	"webtyp.com/icons/laptop"
 	"webtyp.com/icons/location"
 	"webtyp.com/icons/network"

@@ -6,7 +6,7 @@ import (
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"
 
-	devicemanager "github.com/veltylabs/device_manager"
+	devicemanager "github.com/cerover/device_manager"
 )
 
 func zoneAP06(tenant string) devicemanager.Zone {

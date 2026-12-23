@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/veltylabs/device_manager/migrate"
+	"github.com/cerover/device_manager/migrate"
 	"webtyp.com/storage"
 )
 

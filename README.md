@@ -29,7 +29,7 @@ sesión por red local pregunta qué equipo tiene una IP.
 package main
 
 import (
-	devicemanager "github.com/veltylabs/device_manager"
+	devicemanager "github.com/cerover/device_manager"
 	"webtyp.com/fmt"
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"

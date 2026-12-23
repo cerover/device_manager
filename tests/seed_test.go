@@ -4,8 +4,8 @@ import (
 	"testing"
 	"webtyp.com/crud"
 
-	devicemanager "github.com/veltylabs/device_manager"
-	"github.com/veltylabs/device_manager/seed"
+	devicemanager "github.com/cerover/device_manager"
+	"github.com/cerover/device_manager/seed"
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"
 )

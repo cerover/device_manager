@@ -1,7 +1,7 @@
 package ui
 
 import (
-	devicemanager "github.com/veltylabs/device_manager"
+	devicemanager "github.com/cerover/device_manager"
 	"webtyp.com/icons/laptop"
 	"webtyp.com/icons/location"
 	"webtyp.com/icons/network"

@@ -6,8 +6,8 @@ import (
 	"webtyp.com/ddl"
 	"webtyp.com/model"
 
-	devicemanager "github.com/veltylabs/device_manager"
-	"github.com/veltylabs/device_manager/migrate"
+	devicemanager "github.com/cerover/device_manager"
+	"github.com/cerover/device_manager/migrate"
 )
 
 // migrationModels son las tablas de este repo en orden de clave foránea: el orden en que Migrate las crea.

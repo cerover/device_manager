@@ -1,9 +1,9 @@
 package seed
 
 import (
-	devicemanager "github.com/veltylabs/device_manager"
-	"github.com/veltylabs/device_manager/migrate"
-	"github.com/veltylabs/device_manager/ui"
+	devicemanager "github.com/cerover/device_manager"
+	"github.com/cerover/device_manager/migrate"
+	"github.com/cerover/device_manager/ui"
 	"webtyp.com/crud"
 	"webtyp.com/ddl"
 	"webtyp.com/orm"

@@ -4,7 +4,7 @@ import (
 	"webtyp.com/input"
 	"webtyp.com/model"
 
-	"github.com/veltylabs/device_manager/kinds"
+	"github.com/cerover/device_manager/kinds"
 )
 
 // Tipos de equipos reexportados desde kinds (donde residen los literales; ormc requiere kinds en su propio paquete).
