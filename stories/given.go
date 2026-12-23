@@ -7,6 +7,7 @@ import (
 	"github.com/cerover/device_manager/ui"
 	"webtyp.com/apptest"
 	"webtyp.com/components/drive/targetlist"
+	"webtyp.com/lang"
 	"webtyp.com/widget"
 )
 
@@ -47,8 +48,8 @@ func AddDevice(admin *apptest.Session, name string, active bool) {
 	admin.FindButton(crudToggle).Click()
 	admin.FindButton(crudToggle).ExpectState(widget.Open)
 	admin.FillField(devicemanager.Device_.Name, name)
-	admin.Find(clsRadioOption).WithText(typeComputer).Click()
-	admin.Find(clsRadioOption).WithText(accessLocalOnly).Click()
+	admin.Find(clsRadioOption).WithText(lang.Translate(typeComputer).String()).Click()
+	admin.Find(clsRadioOption).WithText(lang.Translate(accessLocalOnly).String()).Click()
 	if active {
 		admin.Check(devicemanager.Device_.IsActive)
 	}
