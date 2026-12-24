@@ -7,7 +7,7 @@ require (
 	webtyp.com/ddl v0.0.69
 	webtyp.com/events v0.1.24
 	webtyp.com/fmt v1.0.6
-	webtyp.com/form v0.4.106
+	webtyp.com/form v0.4.107
 	webtyp.com/icons v0.0.68
 	webtyp.com/input v0.2.24
 	webtyp.com/lang v0.1.30
@@ -36,7 +36,7 @@ require (
 	webtyp.com/definitioncheck v0.0.21 // indirect
 	webtyp.com/document v0.0.7 // indirect
 	webtyp.com/dom v0.13.48 // indirect
-	webtyp.com/erd v0.0.98 // indirect
+	webtyp.com/erd v0.0.99 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/fetch v0.1.36 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
