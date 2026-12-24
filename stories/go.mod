@@ -5,7 +5,7 @@ go 1.27.4
 replace github.com/cerover/device_manager => ../
 
 require (
-	github.com/cerover/device_manager v0.2.214
+	github.com/cerover/device_manager v0.2.215
 	webtyp.com/apptest v0.0.38
 	webtyp.com/components/drive v0.8.109
 	webtyp.com/lang v0.1.30
@@ -27,7 +27,7 @@ require (
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/color v0.1.25 // indirect
-	webtyp.com/components v0.8.110 // indirect
+	webtyp.com/components v0.8.111 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.10 // indirect
 	webtyp.com/crud v0.0.65 // indirect

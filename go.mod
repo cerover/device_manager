@@ -7,11 +7,11 @@ require (
 	webtyp.com/ddl v0.0.69
 	webtyp.com/events v0.1.24
 	webtyp.com/fmt v1.0.6
-	webtyp.com/form v0.4.105
+	webtyp.com/form v0.4.106
 	webtyp.com/icons v0.0.68
 	webtyp.com/input v0.2.24
 	webtyp.com/lang v0.1.30
-	webtyp.com/layout v0.3.213
+	webtyp.com/layout v0.3.214
 	webtyp.com/model v0.2.39
 	webtyp.com/network v0.1.1
 	webtyp.com/orm v0.12.87
@@ -29,7 +29,7 @@ require (
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/components v0.8.110 // indirect
+	webtyp.com/components v0.8.111 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.10 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
