@@ -7,17 +7,17 @@ require (
 	webtyp.com/ddl v0.0.70
 	webtyp.com/events v0.1.25
 	webtyp.com/fmt v1.0.6
-	webtyp.com/form v0.4.114
-	webtyp.com/icons v0.0.71
+	webtyp.com/form v0.4.115
+	webtyp.com/icons v0.0.72
 	webtyp.com/input v0.2.25
 	webtyp.com/lang v0.1.30
-	webtyp.com/layout v0.4.9
+	webtyp.com/layout v0.4.10
 	webtyp.com/model v0.3.2
 	webtyp.com/network v0.1.1
 	webtyp.com/orm v0.13.1
 	webtyp.com/router v0.5.33
 	webtyp.com/storage v0.3.0
-	webtyp.com/svg v0.3.56
+	webtyp.com/svg v0.3.57
 	webtyp.com/time v0.7.1
 	webtyp.com/unixid v0.3.10
 	webtyp.com/view v0.7.4
