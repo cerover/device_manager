@@ -6,7 +6,7 @@ replace github.com/cerover/device_manager => ../
 
 require (
 	github.com/cerover/device_manager v0.2.219
-	webtyp.com/apptest v0.0.44
+	webtyp.com/apptest v0.0.45
 	webtyp.com/components/drive v0.8.109
 	webtyp.com/lang v0.1.30
 	webtyp.com/widget v0.6.61
@@ -70,7 +70,7 @@ require (
 	webtyp.com/router v0.5.32 // indirect
 	webtyp.com/screenshot v0.0.2 // indirect
 	webtyp.com/securityevent v0.0.16 // indirect
-	webtyp.com/sitec v0.2.171 // indirect
+	webtyp.com/sitec v0.2.172 // indirect
 	webtyp.com/storage v0.2.18 // indirect
 	webtyp.com/svg v0.3.56 // indirect
 	webtyp.com/time v0.6.10 // indirect
