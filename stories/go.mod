@@ -5,7 +5,7 @@ go 1.27.4
 replace github.com/cerover/device_manager => ../
 
 require (
-	github.com/cerover/device_manager v0.2.221
+	github.com/cerover/device_manager v0.2.222
 	webtyp.com/apptest v0.0.46
 	webtyp.com/components/drive v0.8.109
 	webtyp.com/lang v0.1.30
