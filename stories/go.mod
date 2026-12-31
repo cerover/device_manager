@@ -5,7 +5,7 @@ go 1.27.4
 replace github.com/cerover/device_manager => ../
 
 require (
-	github.com/cerover/device_manager v0.2.220
+	github.com/cerover/device_manager v0.2.221
 	webtyp.com/apptest v0.0.46
 	webtyp.com/components/drive v0.8.109
 	webtyp.com/lang v0.1.30
@@ -22,13 +22,13 @@ require (
 	golang.org/x/sync v0.23.0 // indirect
 	golang.org/x/tools v0.51.0 // indirect
 	webtyp.com/artifacts v0.1.25 // indirect
-	webtyp.com/await v0.1.4 // indirect
+	webtyp.com/await v0.1.5 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/color v0.1.27 // indirect
 	webtyp.com/components v0.9.7 // indirect
-	webtyp.com/context v0.0.23 // indirect
+	webtyp.com/context v0.0.25 // indirect
 	webtyp.com/country v0.0.10 // indirect
 	webtyp.com/crud v0.1.1 // indirect
 	webtyp.com/css v0.4.54 // indirect
@@ -52,7 +52,7 @@ require (
 	webtyp.com/goesm v0.1.3 // indirect
 	webtyp.com/html v0.0.42 // indirect
 	webtyp.com/icons v0.0.69 // indirect
-	webtyp.com/image v0.1.41 // indirect
+	webtyp.com/image v0.1.42 // indirect
 	webtyp.com/input v0.2.25 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/json v0.5.40 // indirect
@@ -66,7 +66,7 @@ require (
 	webtyp.com/orm v0.12.88 // indirect
 	webtyp.com/postgres v0.4.63 // indirect
 	webtyp.com/preferences v0.0.45 // indirect
-	webtyp.com/pwa v0.3.2 // indirect
+	webtyp.com/pwa v0.3.3 // indirect
 	webtyp.com/router v0.5.32 // indirect
 	webtyp.com/screenshot v0.0.2 // indirect
 	webtyp.com/securityevent v0.0.16 // indirect
